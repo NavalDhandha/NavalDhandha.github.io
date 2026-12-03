@@ -236,77 +236,8 @@
 :root[data-theme=light] .project-visual-architecture { background:#dae1d7; }
 @media(max-width:600px){.project-visual-architecture .architecture-view {font-size:10px;right:9px;bottom:8px;padding:7px 9px;} .project-visual-architecture img{padding:8px 8px 32px}}
 
-/* CONSISTENT PROJECT COVER STYLING */
+/* Case studies and engineering notes */
+.engineering-manifesto{margin:24px 0;padding:16px 0 16px 18px;border-left:2px solid var(--accent);max-width:600px}.engineering-manifesto>span,.note-kicker,.work-intro>span,.more-work>span,.flagship-label{font:500 11px var(--mono);letter-spacing:1px;color:var(--accent)}.engineering-manifesto strong{display:block;font:600 20px/1.4 var(--h);margin:8px 0}.engineering-manifesto p{font-size:14px;color:var(--muted);margin:0}.work-intro,.more-work{padding:12px 0 16px}.work-intro p,.more-work p{margin:6px 0 0;color:var(--muted);font-size:14px}.more-work{grid-column:1/-1;margin-top:28px;border-top:1px solid var(--line)}.flagship-label{display:block;margin-bottom:12px}.flagship-card{border-color:var(--accent)}.case-link{font-weight:700!important;color:var(--accent)!important}.notes-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.note-card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:15px}.note-card h3{font:600 24px/1.25 var(--h);margin:0}.note-card p{color:var(--muted);font-size:15px;line-height:1.65;margin:0}.note-card a{margin-top:auto;color:var(--accent);font-weight:600;font-size:14px}.intro-call{border-top:1px solid var(--line);margin-top:26px;padding-top:20px}.intro-call p{font-size:14px;margin:8px 0}.intro-call a{color:var(--accent);font-weight:600}.navlinks{gap:17px}.detail-page{max-width:960px;margin:0 auto;padding:72px 0 90px}.detail-page h1{font:700 clamp(38px,5.5vw,68px)/1.08 var(--h);letter-spacing:-2px;margin:22px 0}.detail-deck{font-size:21px;color:var(--muted);line-height:1.55;max-width:740px}.detail-meta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 32px}.detail-meta span{border:1px solid var(--line);padding:7px 11px;border-radius:4px;font:12px var(--mono)}.detail-figure{background:#edf1e9;border:1px solid var(--line);border-radius:10px;padding:20px;margin:28px 0}.detail-figure img{width:100%;max-height:440px;object-fit:contain;display:block}.detail-figure figcaption{color:#425246;font-size:13px;margin-top:12px}.detail-body{max-width:740px;margin:42px auto}.detail-body h2{font:600 28px var(--h);margin:32px 0 12px}.detail-body p{font-size:17px;line-height:1.8;color:var(--muted)}.detail-cta{padding:28px;border:1px solid var(--line);border-radius:8px;margin-top:48px}.detail-cta a{color:var(--accent);font-weight:600}.detail-top{display:flex;justify-content:space-between;align-items:center;padding-block:18px;gap:16px}.detail-top a{font-weight:600}.detail-top button{white-space:nowrap}.project-card[hidden],.more-work[hidden],.work-intro[hidden]{display:none!important}@media(min-width:1050px){.project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.project-card.featured,.flagship-card{grid-column:auto}.project-info{padding:22px}.project-links{flex-wrap:wrap;gap:12px}}@media(max-width:1000px){.notes-grid{grid-template-columns:1fr}.navlinks{gap:12px}}@media(max-width:600px){.detail-page{padding-top:42px}.detail-figure{padding:10px}.detail-body p{font-size:16px}.engineering-manifesto strong{font-size:18px}}
 
-.project-visual-image {
-  position: relative;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 10;
-  padding: 16px !important;
-  overflow: hidden;
-  background: #edf1e9;
-  border-bottom: 1px solid var(--line);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-/* All project images */
-.project-visual-image img {
-  position: static;
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  padding: 0;
-  background: transparent;
-  border-radius: 4px;
-}
-
-/* Architecture covers */
-.project-visual-architecture {
-  background: #edf1e9;
-  border: none;
-  border-bottom: 1px solid var(--line);
-}
-
-.project-visual-architecture img {
-  padding: 0;
-  background: transparent;
-  object-fit: contain;
-}
-
-/* Disable image zoom */
-.project-card:hover .project-visual-image img {
-  transform: none;
-}
-
-/* Keep cards visually consistent */
-.project-card {
-  overflow: hidden;
-  border-radius: 10px;
-}
-
-/* Full architecture link */
-.project-visual-architecture .architecture-view {
-  right: 20px;
-  bottom: 20px;
-  background: #17251c;
-  color: #c9f680;
-}
-
-/* Both themes use the same image background */
-:root[data-theme="light"] .project-visual-image,
-:root[data-theme="dark"] .project-visual-image,
-:root[data-theme="light"] .project-visual-architecture,
-:root[data-theme="dark"] .project-visual-architecture {
-  background: #edf1e9;
-}
-
-@media (max-width: 600px) {
-  .project-visual-image {
-    aspect-ratio: 16 / 10;
-    padding: 12px !important;
-  }
-}
+/* Business-focused case study layout */
+.detail-page{width:min(92%,1050px);max-width:1050px}.detail-body{max-width:900px;margin:30px auto 0}.study-section{border-top:1px solid var(--line);padding:28px 0 8px;margin-top:24px}.study-no,.decision-grid article>span{font:500 11px var(--mono);letter-spacing:1px;color:var(--accent)}.study-section h2{font:600 clamp(25px,3vw,36px)/1.2 var(--h);letter-spacing:-.7px;margin:12px 0}.study-section p{margin:12px 0}.study-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0 30px}.study-flow>div{border:1px solid var(--line);background:var(--surface);border-radius:7px;padding:16px 12px;display:grid;gap:8px}.study-flow span{font:11px var(--mono);color:var(--accent)}.study-flow strong{font:600 14px/1.4 var(--h);overflow-wrap:anywhere}.decision-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0}.decision-grid article{padding:22px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}.decision-grid h3{font:600 22px/1.25 var(--h);margin:13px 0}.decision-grid strong{font-size:14px;display:block}.decision-grid p{font-size:14px;line-height:1.65}.study-section .study-caveat{font-size:13px;padding:15px 18px;border-left:2px solid var(--accent)}@media(max-width:700px){.study-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.decision-grid{grid-template-columns:1fr}.detail-top{flex-wrap:wrap}.detail-page{padding-top:42px}}

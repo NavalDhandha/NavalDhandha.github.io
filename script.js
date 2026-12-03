@@ -34,3 +34,9 @@ const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('in-view'); observer.unobserve(entry.target); } });
 }, { threshold: .08 });
 document.querySelectorAll('.section, .project-card, .experience, .skill-block').forEach(el => { el.classList.add('reveal'); observer.observe(el); });
+
+// Keep section dividers in sync with project filters.
+filters.forEach(button => button.addEventListener('click', () => {
+ document.querySelector('.more-work').hidden = !Array.from(document.querySelectorAll('.secondary-card')).some(c=>!c.hidden);
+ document.querySelector('.work-intro').hidden = !Array.from(document.querySelectorAll('.flagship-card')).some(c=>!c.hidden);
+}));
